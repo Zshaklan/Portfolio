@@ -17,7 +17,7 @@ const projects = [
       "A task management app built with HTML, CSS, and JavaScript. Features add/remove tasks, mark as complete, and local storage support for persistence",
     img: TodoImg,
     tech: ["HTML", "CSS", "JavaScript"],
-    link: "https://react-food-omega-three.vercel.app/",
+    link: "https://todo-list-plum-xi-lhhnf2mbow.vercel.app/",
   },
 ];
 
