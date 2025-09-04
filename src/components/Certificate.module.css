@@ -1,0 +1,153 @@
+.certificate {
+  padding: 100px 50px;
+  color: #fff;
+  scroll-margin-top: 100px;
+}
+
+.certificate h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #ff4c60;
+  text-align: center;
+}
+
+.certContainer {
+  display: flex;
+  flex-direction: column;
+  max-width: 1500px;
+  margin: 0 auto;
+  gap: 70px;
+}
+
+.certItem {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(255, 76, 96, 0.3);
+  overflow: hidden;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.certItem:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(255, 76, 96, 0.5);
+}
+
+.certImage img {
+  width: 350px;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.certInfo {
+  padding: 20px;
+}
+
+.certInfo h3 {
+  font-size: 1.5rem;
+  color: #ff4c60;
+  margin-bottom: 10px;
+}
+
+.certInfo p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.viewBtn {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #ff4c60;
+  border-radius: 5px;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.viewBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff4c60;
+}
+
+/* Responsive */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .certificate {
+    padding: 70px 30px;
+  }
+
+  .certificate h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+
+  .certItem {
+    gap: 30px;
+  }
+
+  .certImage img {
+    width: 280px;
+    height: 200px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .certificate {
+    padding: 50px 20px;
+  }
+
+  .certificate h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+
+  .certItem {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .certImage img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .certInfo h3 {
+    font-size: 1.3rem;
+  }
+
+  .certInfo p {
+    font-size: 0.95rem;
+  }
+
+  .viewBtn {
+    padding: 7px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra Small (Phones <480px) */
+@media (max-width: 480px) {
+  .certificate {
+    padding: 40px 15px;
+  }
+
+  .certificate h2 {
+    font-size: 1.6rem;
+  }
+
+  .certInfo h3 {
+    font-size: 1.1rem;
+  }
+
+  .certInfo p {
+    font-size: 0.85rem;
+  }
+}
