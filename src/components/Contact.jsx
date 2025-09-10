@@ -83,10 +83,11 @@ const Contact = () => {
               India
             </p>
             <p>
-              <FaPhone className={classes.icon} /> +91 9876543210
+              <FaPhone className={classes.icon} /> +91 8130528593
             </p>
             <p>
-              <FaEnvelope className={classes.icon} /> hello@example.com
+              <FaEnvelope className={classes.icon} />
+              happyshaklan10499@gmail.com
             </p>
           </div>
 
