@@ -1,6 +1,7 @@
 import classes from "./Projects.module.css";
 import ReactFoodImg from "../assets/ReactFood.png";
 import TodoImg from "../assets/Todo.png";
+import PassMgrImg from "../assets/PassMgr.png";
 
 const projects = [
   {
@@ -10,6 +11,14 @@ const projects = [
     img: ReactFoodImg,
     tech: ["React", "CSS", "JavaScript"],
     link: "https://react-food-omega-three.vercel.app/",
+  },
+  {
+    title: "Password Manager",
+    description:
+      "A secure password manager built with React and a Node.js backend. Create an account, log in, and safely store, edit, and delete your credentials in an encrypted vault. Features form validation, user authentication, client-server integration for persistent storage, and a clean responsive UI — deployed to Vercel for the frontend and a Node/Express backend for APIs.",
+    img: PassMgrImg,
+    tech: ["React", "Node.js", "Express", "MongoDB", "CSS", "JavaScript"],
+    link: "https://passmgr-frontend.vercel.app",
   },
   {
     title: "Todo App",

@@ -5,6 +5,9 @@ import CSSLogo from "../assets/CSS.svg";
 import JSLogo from "../assets/JS.svg";
 import ReactLogo from "../assets/React.svg";
 import profileImg from "../assets/profile.jpg";
+import NodeImg from "../assets/Node.svg";
+import ExpressImg from "../assets/express.png";
+import MongodbImg from "../assets/Mongodb.svg";
 import { useRef } from "react";
 
 const skills = [
@@ -12,6 +15,9 @@ const skills = [
   { name: "CSS", icon: CSSLogo },
   { name: "JavaScript", icon: JSLogo },
   { name: "React", icon: ReactLogo },
+  { name: "Node", icon: NodeImg },
+  { name: "Express", icon: ExpressImg },
+  { name: "MongoDB", icon: MongodbImg },
 ];
 
 export default function About() {

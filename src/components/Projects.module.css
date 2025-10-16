@@ -1,8 +1,9 @@
 .projects {
-  padding: 100px 50px;
+  padding: 60px 40px;
   background: #0a0a1a;
   color: #fff;
   text-align: center;
+  scroll-margin-top: 30px;
 }
 
 .projects h2 {
@@ -13,7 +14,7 @@
 
 .projectGrid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); /* Two columns */
+  grid-template-columns: repeat(3, 1fr);
   gap: 50px;
   justify-items: center;
 }
@@ -56,6 +57,13 @@
   font-size: 1rem;
   margin-bottom: 10px;
   line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: all 0.4s ease;
+  position: relative;
 }
 
 .techStack {
@@ -74,6 +82,24 @@
 /* Responsive */
 @media (max-width: 1024px) {
   .projectGrid {
-    grid-template-columns: 1fr; /* Single column on tablets */
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .projectGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .projects {
+    padding: 40px 20px;
+  }
+  .projects h2 {
+    font-size: 1.6rem;
+  }
+  .projectGrid {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
