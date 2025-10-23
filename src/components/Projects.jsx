@@ -1,16 +1,16 @@
 import classes from "./Projects.module.css";
-import ReactFoodImg from "../assets/ReactFood.png";
+import FoodifyImg from "../assets/Foodify.png";
 import TodoImg from "../assets/Todo.png";
 import PassMgrImg from "../assets/PassMgr.png";
 
 const projects = [
   {
-    title: "ReactFood App",
+    title: "Foodify",
     description:
-      "A simple food ordering app built with React. Browse available meals, add them to the cart, and place orders seamlessly. Includes order validation, dynamic rendering, and backend integration for storing orders.",
-    img: ReactFoodImg,
-    tech: ["React", "CSS", "JavaScript"],
-    link: "https://react-food-omega-three.vercel.app/",
+      "Foodify is a full-stack food ordering web application built using the MERN stack (MongoDB, Express, React, Node.js). It allows users to browse meals, add them to their cart, and place orders securely. Admins can manage orders, update statuses, and monitor user activity through a dedicated dashboard.",
+    img: FoodifyImg,
+    tech: ["React", "Node.js", "Express", "MongoDB", "CSS", "JavaScript"],
+    link: "https://foodify-frontend-ebon.vercel.app",
   },
   {
     title: "Password Manager",
@@ -19,14 +19,6 @@ const projects = [
     img: PassMgrImg,
     tech: ["React", "Node.js", "Express", "MongoDB", "CSS", "JavaScript"],
     link: "https://passmgr-frontend.vercel.app",
-  },
-  {
-    title: "Todo App",
-    description:
-      "A task management app built with HTML, CSS, and JavaScript. Features add/remove tasks, mark as complete, and local storage support for persistence",
-    img: TodoImg,
-    tech: ["HTML", "CSS", "JavaScript"],
-    link: "https://todo-list-plum-xi-lhhnf2mbow.vercel.app/",
   },
 ];
 
